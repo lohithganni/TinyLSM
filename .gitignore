@@ -1,0 +1,4 @@
+*.exe
+*.sstable
+*.wal
+*.manifest
